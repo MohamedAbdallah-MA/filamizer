@@ -1,0 +1,15 @@
+{
+  "name": "filamizer-design-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/browser.mjs",
+    "test:native": "node tests/native.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}

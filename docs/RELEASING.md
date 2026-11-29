@@ -18,9 +18,10 @@ Use this checklist before tagging a Filamizer release.
 6. Check other navigation/theme plugins, keyboard sidebar reordering,
    CSP/offline font behavior and preview fidelity for refraction. These remain
    compatibility or implementation tasks to resolve before stable release.
-7. Prepare screenshots, a generic demo, install instructions and support details.
-   Run dependency audit, review the archive and ensure it contains no credentials,
-   development dependencies, local databases or host application files.
+7. Prepare screenshots, a generic demo, and support details. Keep the public
+   documentation in `README.md`, with same-page anchors for its sections and
+   absolute URLs for external files. Run dependency audit and review the archive
+   for credentials, development dependencies, local databases and host files.
 8. Tag a release only after the checks pass; distribute through the chosen
    Composer repository and submit the listing separately to Filament.
 

@@ -30,4 +30,6 @@ Follow the [panel registration example](../README.md#2-register-the-plugin-and-g
 
 ## 4. Submit or update the Filament listing
 
-Use **Submit plugins** in the [Filament plugin directory](https://filamentphp.com/plugins). Include the Composer package name, compatibility, installation instructions, screenshots, and a support contact. If you maintain an older listing, update its installation instructions to use the current package name.
+Manage the listing in the [Filament author panel](https://filamentphp.com/author). Use the current `README.md` for the listing documentation, with the Composer package name, compatibility, screenshots and a support contact in the listing fields.
+
+After publishing documentation, open the [Filament listing](https://filamentphp.com/plugins/mohamed-abdallah-filamizer) and [Packagist README](https://packagist.org/packages/filamizer/filamizer). Confirm that **Using the editors**, **Configuration and integration**, and **Upgrading** appear on each page and that their navigation links scroll to those sections.
